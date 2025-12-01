@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="15.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Poker.CMS.Scheduler.Infrastructure\Poker.CMS.Scheduler.Infrastructure.csproj" />
+    <ProjectReference Include="..\Poker.CMS.Scheduler.Shared\Poker.CMS.Scheduler.Shared.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Resolver\" />
+  </ItemGroup>
+
+</Project>

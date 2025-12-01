@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poker.CMS.Scheduler.Domain", "Poker.CMS.Scheduler.Domain\Poker.CMS.Scheduler.Domain.csproj", "{6B4C84AC-D90D-47E4-B4FB-48F7F7300805}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poker.CMS.Scheduler.Infrastructure", "Poker.CMS.Scheduler.Infrastructure\Poker.CMS.Scheduler.Infrastructure.csproj", "{5732BA03-3379-4D8F-88B1-B1A993DBFFEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poker.CMS.Scheduler.Shared", "Poker.CMS.Scheduler.Shared\Poker.CMS.Scheduler.Shared.csproj", "{2ABE5464-0CBD-40FC-B832-960AE1E1C757}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poker.CMS.Scheduler.Api", "Poker.CMS.Scheduler.Api\Poker.CMS.Scheduler.Api.csproj", "{9BD3BED3-7B85-452D-9A22-629E38F2EAB1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		.dockerignore = .dockerignore
+		.gitignore = .gitignore
+		.gitlab-ci.yml = .gitlab-ci.yml
+		Dockerfile = Dockerfile
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6B4C84AC-D90D-47E4-B4FB-48F7F7300805}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B4C84AC-D90D-47E4-B4FB-48F7F7300805}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B4C84AC-D90D-47E4-B4FB-48F7F7300805}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B4C84AC-D90D-47E4-B4FB-48F7F7300805}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5732BA03-3379-4D8F-88B1-B1A993DBFFEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5732BA03-3379-4D8F-88B1-B1A993DBFFEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5732BA03-3379-4D8F-88B1-B1A993DBFFEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5732BA03-3379-4D8F-88B1-B1A993DBFFEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2ABE5464-0CBD-40FC-B832-960AE1E1C757}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2ABE5464-0CBD-40FC-B832-960AE1E1C757}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2ABE5464-0CBD-40FC-B832-960AE1E1C757}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2ABE5464-0CBD-40FC-B832-960AE1E1C757}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BD3BED3-7B85-452D-9A22-629E38F2EAB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BD3BED3-7B85-452D-9A22-629E38F2EAB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BD3BED3-7B85-452D-9A22-629E38F2EAB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BD3BED3-7B85-452D-9A22-629E38F2EAB1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8779A3EA-C8DE-4D69-9710-E8F4402344BE}
+	EndGlobalSection
+EndGlobal

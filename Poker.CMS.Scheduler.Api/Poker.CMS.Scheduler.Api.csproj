@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Hangfire.Core" Version="1.8.21" />
+    <PackageReference Include="MaxMind.GeoIP2" Version="5.3.0" />
+    <PackageReference Include="Scrutor" Version="6.1.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+	<!-- <Compile Remove="Controllers\**" /> -->
+    <!-- <Content Remove="Controllers\**" /> -->
+    <!-- <EmbeddedResource Remove="Controllers\**" /> -->
+    <!-- <None Remove="Controllers\**" /> -->
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Models\Request\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Poker.CMS.Scheduler.Domain\Poker.CMS.Scheduler.Domain.csproj" />
+    <ProjectReference Include="..\Poker.CMS.Scheduler.Infrastructure\Poker.CMS.Scheduler.Infrastructure.csproj" />
+    <ProjectReference Include="..\Poker.CMS.Scheduler.Shared\Poker.CMS.Scheduler.Shared.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="GeoIP\GeoLite2-City.mmdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,51 @@
+# Ignore build outputs and artifacts
+bin/
+obj/
+out/
+
+# Ignore temporary files and directories
+*.user
+*.userosscache
+*.suo
+*.swp
+*.sln.docstates
+*.bak
+*.tmp
+*.log
+*.db
+
+# Ignore configuration files
+appsettings.json
+appsettings.dev.json
+appsettings.fire.json
+appsettings.Localhost.json
+appsettings.qat.json
+appsettings.pro.json
+appsettings.json
+
+# Ignore Dockerfile (unless you explicitly want to copy it in the image)
+Dockerfile
+
+# Ignore node_modules if you're using npm or yarn in the project
+node_modules/
+
+# Ignore IDE-related files
+.vscode/
+.idea/
+
+# Ignore Git files
+!.git/
+.gitignore
+
+# Ignore publish directory if you're not publishing from the build context
+publish/
+
+# If using the .NET CLI, exclude the tools folder
+tools/
+
+# Exclude any files related to Visual Studio (if applicable)
+.vs/
+
+# Ignore package restore files
+.nuget/
+packages/
